@@ -1,0 +1,1 @@
+{"description":"Emberfall Tactics — a small grid tactics game with a DOM-free engine, terrain, and a scoring AI. Vanilla JS, no dependencies.","license":"MIT","name":"turn-based-tactics","private":true,"scripts":{"sim":"node sim.js","test":"node --test"},"type":"module","version":"1.0.0"}
